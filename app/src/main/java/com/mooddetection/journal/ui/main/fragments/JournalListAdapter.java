@@ -1,0 +1,1 @@
+// Optional: placeholder file if you wish to display list of journal entries later. Not required for MVP.
